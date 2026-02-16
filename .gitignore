@@ -1,0 +1,15 @@
+# Credentials & Secrets
+.env
+config.js
+secrets.json
+
+# Dependencies
+node_modules/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
